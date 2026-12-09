@@ -4,7 +4,7 @@
     <body>
       <trans-unit id="994363f08f9fbfa3b3994ff7b35c6904fdff18d8" datatype="html" xml:space="preserve">
         <source> Profile</source>
-        <target state="needs-translation">Perfil</target>
+        <target state="translated"> Perfil</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/app.component.html</context>
           <context context-type="linenumber">19</context>
@@ -1224,6 +1224,7 @@
       </trans-unit>
       <trans-unit id="682ca154aba791fe87aa293b29c921247e12da9c" datatype="html">
         <source>Commit hash:</source>
+        <target state="translated">Hash de confirmação:</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/dialogs/about-dialog/about-dialog.component.html</context>
           <context context-type="linenumber">31</context>
@@ -2165,6 +2166,7 @@
       </trans-unit>
       <trans-unit id="4e1291cb1d579e7b7a1b802e6a8fd16ef7a557fa" datatype="html">
         <source>Crop file</source>
+        <target state="translated">Arquivo de recorte</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/main.component.html</context>
           <context context-type="linenumber">160,162</context>
@@ -2173,6 +2175,7 @@
       </trans-unit>
       <trans-unit id="44d007f6f8a2b19f12d85f9e49647b4ac02d7cbe" datatype="html">
         <source>Crop from (seconds)</source>
+        <target state="translated">Recorte de (segundos)</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/main.component.html</context>
           <context context-type="linenumber">164,166</context>
@@ -2181,6 +2184,7 @@
       </trans-unit>
       <trans-unit id="661206c3ab91fa81e9d8b40afb29f1866b78432f" datatype="html">
         <source>Crop to (seconds)</source>
+        <target state="translated">Recortar para (segundos)</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/main.component.html</context>
           <context context-type="linenumber">169,171</context>
@@ -2189,6 +2193,7 @@
       </trans-unit>
       <trans-unit id="7220285196408439810" datatype="html">
         <source>Download for <x id="url" equiv-text="url"/> has been queued!</source>
+        <target state="translated">O download para <x id="url" equiv-text="url"/> foi enfileirado!</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/main.component.ts</context>
           <context context-type="linenumber">403</context>
@@ -2196,6 +2201,7 @@
       </trans-unit>
       <trans-unit id="dad95154dcef3509b8cc705046061fd24994bbb7" datatype="html">
         <source>views</source>
+        <target state="translated">visualizações</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/player/player.component.html</context>
           <context context-type="linenumber">16</context>
@@ -2204,6 +2210,7 @@
       </trans-unit>
       <trans-unit id="82421c3e46a0453a70c42900eab51d58d79e6599" datatype="html">
         <source>Main</source>
+        <target state="translated">Geral</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">4</context>
@@ -2212,6 +2219,7 @@
       </trans-unit>
       <trans-unit id="54c512cca1923ab72faf1a0bd98d3d172469629a" datatype="html">
         <source>URL this app will be accessed from, without the port.</source>
+        <target state="translated">URL de onde este aplicativo será acessado, sem a porta.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">11</context>
@@ -2220,6 +2228,7 @@
       </trans-unit>
       <trans-unit id="cb2741a46e3560f6bc6dfd99d385e86b08b26d72" datatype="html">
         <source>Port</source>
+        <target state="translated">Porta</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">16</context>
@@ -2228,6 +2237,7 @@
       </trans-unit>
       <trans-unit id="22e8f1d0423a3b784fe40fab187b92c06541b577" datatype="html">
         <source>The desired port. Default is 17442.</source>
+        <target state="translated">A porta desejada. O padrão é 17442.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">17</context>
@@ -2236,6 +2246,7 @@
       </trans-unit>
       <trans-unit id="d4477669a560750d2064051a510ef4d7679e2f3e" datatype="html">
         <source>Multi-user mode</source>
+        <target state="translated">Modo Multiusuário</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">26</context>
@@ -2244,6 +2255,7 @@
       </trans-unit>
       <trans-unit id="2eb03565fcdce7a7a67abc277a936a32fcf51557" datatype="html">
         <source>Users base path</source>
+        <target state="translated">Diretório base de usuários</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">30</context>
@@ -2252,6 +2264,7 @@
       </trans-unit>
       <trans-unit id="a64505c41150663968e277ec9b3ddaa5f4838798" datatype="html">
         <source>Base path for users and their downloaded videos.</source>
+        <target state="translated">Diretório base para usuários e seus vídeos baixados.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">31</context>
@@ -2260,6 +2273,7 @@
       </trans-unit>
       <trans-unit id="4e3120311801c4acd18de7146add2ee4a4417773" datatype="html">
         <source>Allow subscriptions</source>
+        <target state="translated">Permitir inscrições</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">40</context>
@@ -2268,6 +2282,7 @@
       </trans-unit>
       <trans-unit id="4bee2a4bef2d26d37c9b353c278e24e5cd309ce3" datatype="html">
         <source>Subscriptions base path</source>
+        <target state="translated">Diretório base para Inscrições</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">44</context>
@@ -2276,6 +2291,7 @@
       </trans-unit>
       <trans-unit id="bc9892814ee2d119ae94378c905ea440a249b84a" datatype="html">
         <source>Base path for videos from your subscribed channels and playlists. It is relative to YTDL-Material's root folder.</source>
+        <target state="translated">Diretório base para vídeos das inscrições em canais e playlists. Relativo ao diretório raiz do YTDL-Material.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">45</context>
@@ -2284,6 +2300,7 @@
       </trans-unit>
       <trans-unit id="5bef4b25ba680da7fff06b86a91b1fc7e6a926e3" datatype="html">
         <source>Check interval</source>
+        <target state="translated">Intervalo de verificação</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">50</context>
@@ -2292,6 +2309,7 @@
       </trans-unit>
       <trans-unit id="0f56a7449b77630c114615395bbda4cab398efd8" datatype="html">
         <source>Unit is seconds, only include numbers.</source>
+        <target state="translated">Unidade em segundos, inclua apenas números.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">51</context>
@@ -2300,6 +2318,7 @@
       </trans-unit>
       <trans-unit id="13759b09a7f4074ceee8fa2f968f9815fdf63295" datatype="html">
         <source>Sometimes new videos are downloaded before being fully processed. This setting will mean new videos will be checked for a higher quality version the following day.</source>
+        <target state="translated">Às vezes, novos vídeos são baixados antes de serem totalmente processados. Essa configuração fará com que os novos vídeos sejam verificados para uma versão de maior qualidade no dia seguinte.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">55</context>
@@ -2308,6 +2327,7 @@
       </trans-unit>
       <trans-unit id="3d1a47dc18b7bd8b5d9e1eb44b235ed9c4a2b513" datatype="html">
         <source>Redownload fresh uploads</source>
+        <target state="translated">Baixar novamente os envios mais recentes</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">55</context>
@@ -2316,6 +2336,7 @@
       </trans-unit>
       <trans-unit id="27a56aad79d8b61269ed303f11664cc78bcc2522" datatype="html">
         <source>Theme</source>
+        <target state="translated">Tema</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">64</context>
@@ -2324,6 +2345,7 @@
       </trans-unit>
       <trans-unit id="ff7cee38a2259526c519f878e71b964f41db4348" datatype="html">
         <source>Default</source>
+        <target state="translated">Padrão</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">66</context>
@@ -2332,6 +2354,7 @@
       </trans-unit>
       <trans-unit id="7a6bacee4c31cb5c0ac2d24274fb4610d8858602" datatype="html">
         <source>Allow theme change</source>
+        <target state="translated">Permitir alteração do tema</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">72</context>
@@ -2349,6 +2372,7 @@
       </trans-unit>
       <trans-unit id="0ba25ad86a240576c4f20a2fada4722ebba77b1e" datatype="html">
         <source>Downloader</source>
+        <target state="translated">Baixador</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">96</context>
@@ -2357,6 +2381,7 @@
       </trans-unit>
       <trans-unit id="ab2756805742e84ad0cc0468f4be2d8aa9f855a5" datatype="html">
         <source>Audio folder path</source>
+        <target state="translated">Diretório para áudio</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">103</context>
@@ -2365,6 +2390,7 @@
       </trans-unit>
       <trans-unit id="c2c89cdf45d46ea64d2ed2f9ac15dfa4d77e26ca" datatype="html">
         <source>Path for audio only downloads. It is relative to YTDL-Material's root folder.</source>
+        <target state="translated">Diretório para downloads de 'áudio apenas'. Relativo ao diretório raiz do YTDL-Material.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">104</context>
@@ -2373,6 +2399,7 @@
       </trans-unit>
       <trans-unit id="46826331da1949bd6fb74624447057099c9d20cd" datatype="html">
         <source>Video folder path</source>
+        <target state="translated">Diretório de Vídeos</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">110</context>
@@ -2381,6 +2408,7 @@
       </trans-unit>
       <trans-unit id="17c92e6d47a213fa95b5aa344b3f258147123f93" datatype="html">
         <source>Path for video downloads. It is relative to YTDL-Material's root folder.</source>
+        <target state="translated">Diretório para download de vídeos. Relativo ao diretório raiz do YTDL-Material.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">111</context>
@@ -2389,6 +2417,7 @@
       </trans-unit>
       <trans-unit id="cfe829634b1144bc44b6d38cf5584ea65db9804f" datatype="html">
         <source>Default file output</source>
+        <target state="translated">Arquivo de destino padrão</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">117</context>
@@ -2397,6 +2426,7 @@
       </trans-unit>
       <trans-unit id="1148fd45287ff09955b938756bc302042bcb29c7" datatype="html">
         <source>Path is relative to the above download paths. Don't include extension.</source>
+        <target state="translated">O caminho é relativo ao diretório de download acima. Não inclua extensão.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">120</context>
@@ -2405,6 +2435,7 @@
       </trans-unit>
       <trans-unit id="ef418d4ece7c844f3a5e431da1aa59bedd88da7b" datatype="html">
         <source>Global custom args</source>
+        <target state="translated">Parâmetro global personalizado</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">127</context>
@@ -2413,6 +2444,7 @@
       </trans-unit>
       <trans-unit id="fd374bee82dab66055b933496860f82b7b780159" datatype="html">
         <source>Global custom args for downloads on the home page. (Set args for subscriptions for each subscriptions separately!) Args are delimited using two commas like so: ,,</source>
+        <target state="translated">Argumentos globais personalizados para downloads na página inicial. (Defina os argumentos para cada inscrição separadamente! Os argumentos são delimitados por duas vírgulas, assim: ,,</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">128</context>
@@ -2421,6 +2453,7 @@
       </trans-unit>
       <trans-unit id="04201f9d27abd7d6f58a4328ab98063ce1072006" datatype="html">
         <source>Categories</source>
+        <target state="translated">Categorias</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">138</context>
@@ -2429,6 +2462,7 @@
       </trans-unit>
       <trans-unit id="1f6d3986a970af27f16f8a95ce0dc3033cc90a83" datatype="html">
         <source>With this setting enabled, if a single video matches a category, the entire playlist will receive that category.</source>
+        <target state="translated">Com esta configuração ativada, se um único vídeo corresponder a uma categoria, toda a lista de reprodução receberá essa categoria.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">152</context>
@@ -2437,6 +2471,7 @@
       </trans-unit>
       <trans-unit id="5da94ccb2301f586af26916e921bdad6d673ab58" datatype="html">
         <source>Allow playlist categorization</source>
+        <target state="translated">Permitir categorização da lista de reprodução</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">152</context>
@@ -2445,6 +2480,7 @@
       </trans-unit>
       <trans-unit id="78e49b7339b4fa7184dd21bcaae107ce9b7076f6" datatype="html">
         <source>Use youtube-dl archive</source>
+        <target state="translated">Use o arquivo youtube-dl</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">160</context>
@@ -2453,6 +2489,7 @@
       </trans-unit>
       <trans-unit id="ffc19f32b1cba0daefc0e5668f89346db1db83ad" datatype="html">
         <source>Include thumbnail</source>
+        <target state="translated">Incluir miniatura</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">164</context>
@@ -2461,6 +2498,7 @@
       </trans-unit>
       <trans-unit id="384de8f8f112c9e6092eb2698706d391553f3e8d" datatype="html">
         <source>Include metadata</source>
+        <target state="translated">Incluir metadados</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">168</context>
@@ -2469,6 +2507,7 @@
       </trans-unit>
       <trans-unit id="6c2714fbfa525868fea90cc7a8f8de62458fbecf" datatype="html">
         <source>Max concurrent downloads</source>
+        <target state="translated">Número máximo de downloads simultâneos</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">177</context>
@@ -2477,6 +2516,7 @@
       </trans-unit>
       <trans-unit id="4f9f174dc9939283b3192acc9e87d6c1e4cca118" datatype="html">
         <source>Limits the amount of downloads that can be simultaneously downloaded. Use -1 for no limit.</source>
+        <target state="translated">Limita a quantidade de downloads que podem ser feitos simultaneamente. Use -1 para não haver limite.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">178</context>
@@ -2485,6 +2525,7 @@
       </trans-unit>
       <trans-unit id="a30fc9944a494022ba67b3046ad3d27c62dd7fee" datatype="html">
         <source>Download rate limit</source>
+        <target state="translated">Limite de taxa de download</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">183</context>
@@ -2493,6 +2534,7 @@
       </trans-unit>
       <trans-unit id="0af5ee1867be592a6cd35a94faba8833b52c740f" datatype="html">
         <source>Rate limits your downloads to the specified amount. Ex: 200K</source>
+        <target state="translated">A taxa limita seus downloads ao valor especificado. Ex: 200K</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">184</context>
@@ -2501,6 +2543,7 @@
       </trans-unit>
       <trans-unit id="fb35145bfb84521e21b6385363d59221f436a573" datatype="html">
         <source>Kill all downloads</source>
+        <target state="translated">Parar todos os downloads</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">193</context>
@@ -2509,6 +2552,7 @@
       </trans-unit>
       <trans-unit id="d5f69691f9f05711633128b5a3db696783266b58" datatype="html">
         <source>Extra</source>
+        <target state="translated">Extra</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">200</context>
@@ -2517,6 +2561,7 @@
       </trans-unit>
       <trans-unit id="61f8fd90b5f8cb20c70371feb2ee5e1fac5a9095" datatype="html">
         <source>Top title</source>
+        <target state="translated">Título principal</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">206</context>
@@ -2525,6 +2570,7 @@
       </trans-unit>
       <trans-unit id="78d3531417c0d4ba4c90f0d4ae741edc261ec8df" datatype="html">
         <source>File manager enabled</source>
+        <target state="translated">Gerenciador de arquivos ativado</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">211</context>
@@ -2533,6 +2579,7 @@
       </trans-unit>
       <trans-unit id="a5a1be0a5df07de9eec57f5d2a86ed0204b2e75a" datatype="html">
         <source>Downloads manager enabled</source>
+        <target state="translated">Gerenciador de downloads ativado</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">214</context>
@@ -2541,6 +2588,7 @@
       </trans-unit>
       <trans-unit id="c33bd5392b39dbed36b8e5a1145163a15d45835f" datatype="html">
         <source>Allow quality select</source>
+        <target state="translated">Permitir seleção de qualidade</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">217</context>
@@ -2549,6 +2597,7 @@
       </trans-unit>
       <trans-unit id="bda5508e24e0d77debb28bcd9194d8fefb1cfb92" datatype="html">
         <source>Download only mode</source>
+        <target state="translated">Modo somente download</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">220</context>
@@ -2565,6 +2614,7 @@
       </trans-unit>
       <trans-unit id="1c4dbce56d96b8974aac24a02f7ab2ee81415014" datatype="html">
         <source>Enable Public API</source>
+        <target state="translated">Ativar API pública</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">231</context>
@@ -2573,6 +2623,7 @@
       </trans-unit>
       <trans-unit id="23bd81dcc30b74d06279a26d7a42e8901c1b124e" datatype="html">
         <source>Public API Key</source>
+        <target state="translated">Chave de API pública</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">236</context>
@@ -2581,6 +2632,7 @@
       </trans-unit>
       <trans-unit id="41016a73d8ad85e6cb26dffa0a8fab9fe8f60d8e" datatype="html">
         <source>View documentation</source>
+        <target state="translated">Ver documentação</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">237</context>
@@ -2589,6 +2641,7 @@
       </trans-unit>
       <trans-unit id="00a94f58d9eb2e3aa561440eabea616d0c937fa2" datatype="html">
         <source>This will delete your old API key!</source>
+        <target state="translated">Isso irá excluir sua chave API anterior!</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">241</context>
@@ -2597,6 +2650,7 @@
       </trans-unit>
       <trans-unit id="1b258b258b4cc475ceb2871305b61756b0134f4a" datatype="html">
         <source>Generate</source>
+        <target state="translated">Gerar</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">241</context>
@@ -2605,6 +2659,7 @@
       </trans-unit>
       <trans-unit id="d5d7c61349f3b0859336066e6d453fc35d334fe5" datatype="html">
         <source>Use YouTube API</source>
+        <target state="translated">Usar API do YouTube</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">250</context>
@@ -2613,6 +2668,7 @@
       </trans-unit>
       <trans-unit id="ce10d31febb3d9d60c160750570310f303a22c22" datatype="html">
         <source>Youtube API Key</source>
+        <target state="translated">Chave de API do YouTube</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">254</context>
@@ -2621,6 +2677,7 @@
       </trans-unit>
       <trans-unit id="8602e313cdfa7c4cc475ccbe86459fce3c3fd986" datatype="html">
         <source>Generating a key is easy!</source>
+        <target state="translated">Gerar uma chave é fácil!</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">255</context>
@@ -2641,6 +2698,7 @@
       </trans-unit>
       <trans-unit id="5fb1e0083c9b2a40ac8ae7dcb2618311c291b8b9" datatype="html">
         <source>Auto-download Twitch Chat</source>
+        <target state="translated">Download automático do chat da Twitch</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">262</context>
@@ -2665,6 +2723,7 @@
       </trans-unit>
       <trans-unit id="c55604d30653e3d8310190d8d26761226132a901" datatype="html">
         <source>Enables a button to skip ads when viewing supported videos.</source>
+        <target state="translated">Ativa um botão para pular anúncios ao visualizar vídeos compatíveis.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">271</context>
@@ -2673,6 +2732,7 @@
       </trans-unit>
       <trans-unit id="4c8f776635ead63103de9d21b28e95eceaf5ab53" datatype="html">
         <source>Use SponsorBlock API</source>
+        <target state="translated">Use a API do SponsorBlock</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">271</context>
@@ -2681,6 +2741,7 @@
       </trans-unit>
       <trans-unit id="e243d8408e1a3d2ef6501b85899d02374ea34880" datatype="html">
         <source>Generates NFO files with every download, primarily used by Kodi.</source>
+        <target state="translated">Gera arquivos NFO a cada download, usados principalmente pelo Kodi.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">274</context>
@@ -2689,6 +2750,7 @@
       </trans-unit>
       <trans-unit id="e65fce85d6177d3582b376f9d622daebca5ee0da" datatype="html">
         <source>Generate NFO files</source>
+        <target state="translated">Gerar arquivos NFO</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">274</context>
@@ -2697,6 +2759,7 @@
       </trans-unit>
       <trans-unit id="7f09776373995003161235c0c8d02b7f91dbc4df" datatype="html">
         <source>to download the official YoutubeDL-Material Chrome extension manually.</source>
+        <target state="translated">para baixar a extensão do YoutubeDL-Material para o Chrome manualmente.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">283</context>
@@ -2705,6 +2768,7 @@
       </trans-unit>
       <trans-unit id="5b5296423906ab3371fdb2b5a5aaa83acaa2ee52" datatype="html">
         <source>You must manually load the extension and modify the extension's settings to set the frontend URL.</source>
+        <target state="translated">Você deve carregar a extensão manualmente e alterar as configurações para a URL inicial.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">284</context>
@@ -2713,6 +2777,7 @@
       </trans-unit>
       <trans-unit id="9a2ec6da48771128384887525bdcac992632c863" datatype="html">
         <source>to install the official YoutubeDL-Material Firefox extension right off the Firefox extensions page.</source>
+        <target state="translated">para instalar a extensão oficial do YoutubeDL-Material para o Firefox diretamente da página de extensões.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">289</context>
@@ -2721,6 +2786,7 @@
       </trans-unit>
       <trans-unit id="eb81be6b49e195e5307811d1d08a19259d411f37" datatype="html">
         <source>Detailed setup instructions.</source>
+        <target state="translated">Instruções de configuração detalhadas.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">290</context>
@@ -2729,6 +2795,7 @@
       </trans-unit>
       <trans-unit id="cb17ff8fe3961cf90f44bee97c88a3f3347a7e55" datatype="html">
         <source>Not much is required other than changing the extension's settings to set the frontend URL.</source>
+        <target state="translated">Nada além de alterar a configuração da extensão para a URL inicial é necessário.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">290</context>
@@ -2737,6 +2804,7 @@
       </trans-unit>
       <trans-unit id="61b81b11aad0b9d970ece2fce18405f07eac69c2" datatype="html">
         <source>Drag the link below to your bookmarks, and you're good to go! Just navigate to the YouTube video you'd like to download, and click the bookmark.</source>
+        <target state="translated">Arraste o link abaixo para seus favoritos e pronto! Basta navegar até o vídeo do YouTube que você deseja baixar e clicar no marcador.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">295</context>
@@ -2745,6 +2813,7 @@
       </trans-unit>
       <trans-unit id="c505d6c5de63cc700f0aaf8a4b31fae9e18024e5" datatype="html">
         <source>Generate 'audio only' bookmarklet</source>
+        <target state="translated">Gerar marcador de página 'somente áudio'</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">296</context>
@@ -2753,6 +2822,7 @@
       </trans-unit>
       <trans-unit id="fb324ec7da611c6283caa6fc6257c39a56d6aaf7" datatype="html">
         <source>Database</source>
+        <target state="translated">Banco de dados</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">305</context>
@@ -2761,6 +2831,7 @@
       </trans-unit>
       <trans-unit id="47955e2cc6986625528b4352034858180d675281" datatype="html">
         <source>Database location:</source>
+        <target state="translated">Localização do banco de dados:</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">311</context>
@@ -2769,6 +2840,7 @@
       </trans-unit>
       <trans-unit id="9f8de81d44ec2a9a58b97e589b9e3154b3966c60" datatype="html">
         <source>Records per table</source>
+        <target state="translated">Registros por tabela</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">312</context>
@@ -2777,6 +2849,7 @@
       </trans-unit>
       <trans-unit id="3913164a51898aac444bf6c7150e46ad5a8a18ad" datatype="html">
         <source>MongoDB Connection String</source>
+        <target state="translated">String de conexão do MongoDB</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">320</context>
@@ -2785,6 +2858,7 @@
       </trans-unit>
       <trans-unit id="5473e36f5102e2ae22ce4c6620cacc40cc98da95" datatype="html">
         <source>Example:</source>
+        <target state="translated">Exemplo:</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">321</context>
@@ -2793,6 +2867,7 @@
       </trans-unit>
       <trans-unit id="d54142de169844b014ae913a4056c31495f4a305" datatype="html">
         <source>Test connection string</source>
+        <target state="translated">String de conexão de teste</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">325</context>
@@ -2801,6 +2876,7 @@
       </trans-unit>
       <trans-unit id="98e94c9bdac1ca8beb29d73b2e6f7a9e5e035aec" datatype="html">
         <source>Transfer DB to</source>
+        <target state="translated">Transferir DB para</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">329</context>
@@ -2809,6 +2885,7 @@
       </trans-unit>
       <trans-unit id="b1c08387975e6feada407c9b5f5f564261b8192b" datatype="html">
         <source>Database information could not be retrieved. Check the server logs for more information.</source>
+        <target state="translated">Não foi possível recuperar as informações do banco de dados. Verifique os registros do servidor para obter mais informações.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">333</context>
@@ -2817,6 +2894,7 @@
       </trans-unit>
       <trans-unit id="bc2e854e111ecf2bd7db170da5e3c2ed08181d88" datatype="html">
         <source>Advanced</source>
+        <target state="translated">Avançado</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">341</context>
@@ -2825,6 +2903,7 @@
       </trans-unit>
       <trans-unit id="ec71e08aee647ea4a71fd6b7510c54d84a797ca6" datatype="html">
         <source>Select a downloader</source>
+        <target state="translated">Selecione um baixador</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">347</context>
@@ -2833,6 +2912,7 @@
       </trans-unit>
       <trans-unit id="5fab47f146b0a4b809dcebf3db9da94df6299ea1" datatype="html">
         <source>Use default downloading agent</source>
+        <target state="translated">Usar agente de download padrão</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">356</context>
@@ -2841,6 +2921,7 @@
       </trans-unit>
       <trans-unit id="c776eb4992b6c98f58cd89b20c1ea8ac37888521" datatype="html">
         <source>Select a download agent</source>
+        <target state="translated">Selecione o agente do baixador</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">360</context>
@@ -2849,6 +2930,7 @@
       </trans-unit>
       <trans-unit id="0c43af932e6a4ee85500e28f01b3538b4eb27bc4" datatype="html">
         <source>Log Level</source>
+        <target state="translated">Nível do Log</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">374</context>
@@ -2857,6 +2939,7 @@
       </trans-unit>
       <trans-unit id="db6c192032f4cab809aad35215f0aa4765761897" datatype="html">
         <source>Login expiration</source>
+        <target state="translated">Expiração do login</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">386</context>
@@ -2865,6 +2948,7 @@
       </trans-unit>
       <trans-unit id="dc3d990391c944d1fbfc7cfb402f7b5e112fb3a8" datatype="html">
         <source>Allow advanced download</source>
+        <target state="translated">Permitir Download avançado</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">397</context>
@@ -2873,6 +2957,7 @@
       </trans-unit>
       <trans-unit id="431e5f3a0dde88768d1074baedd65266412b3f02" datatype="html">
         <source>Use Cookies</source>
+        <target state="translated">Usar Cookies</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">405</context>
@@ -2881,6 +2966,7 @@
       </trans-unit>
       <trans-unit id="80651a7ad1229ea6613557d3559f702cfa5aecf5" datatype="html">
         <source>Set Cookies</source>
+        <target state="translated">Definir cookies</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">406</context>
@@ -2889,6 +2975,7 @@
       </trans-unit>
       <trans-unit id="635285fa5624d50a408feb7eb564c0db0d3f1ce1" datatype="html">
         <source>Restart server</source>
+        <target state="translated">Reinicie o servidor</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">418</context>
@@ -2897,6 +2984,7 @@
       </trans-unit>
       <trans-unit id="4d13a9cd5ed3dcee0eab22cb25198d43886942be" datatype="html">
         <source>Users</source>
+        <target state="translated">Usuários</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">427</context>
@@ -2905,6 +2993,7 @@
       </trans-unit>
       <trans-unit id="37224420db54d4bc7696f157b779a7225f03ca9d" datatype="html">
         <source>Allow user registration</source>
+        <target state="translated">Permitir cadastro de usuários</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">433</context>
@@ -2913,6 +3002,7 @@
       </trans-unit>
       <trans-unit id="fa548cee6ea11c160a416cac3e6bdec0363883dc" datatype="html">
         <source>Auth method</source>
+        <target state="translated">Método de autenticação</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">437</context>
@@ -2921,6 +3011,7 @@
       </trans-unit>
       <trans-unit id="4f56ced9d6b85aeb1d4346433361d47ea72dac1a" datatype="html">
         <source>Internal</source>
+        <target state="translated">Interno</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">439</context>
@@ -2929,6 +3020,7 @@
       </trans-unit>
       <trans-unit id="e3d7c5f019e79a3235a28ba24df24f11712c7627" datatype="html">
         <source>LDAP</source>
+        <target state="translated">LDAP</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">442</context>
@@ -2937,6 +3029,7 @@
       </trans-unit>
       <trans-unit id="1db9789b93069861019bd0ccaa5d4706b00afc61" datatype="html">
         <source>LDAP URL</source>
+        <target state="translated">URL LDAP</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">449</context>
@@ -2945,6 +3038,7 @@
       </trans-unit>
       <trans-unit id="f50fa6c09c8944aed504f6325f2913ee6c7a296a" datatype="html">
         <source>Bind DN</source>
+        <target state="translated">Vincular DN</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">454</context>
@@ -2953,6 +3047,7 @@
       </trans-unit>
       <trans-unit id="080cc6abcba236390fc22e79792d0d3443a3bd2a" datatype="html">
         <source>Bind Credentials</source>
+        <target state="translated">Vincular credenciais</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">459</context>
@@ -2961,6 +3056,7 @@
       </trans-unit>
       <trans-unit id="cfa67d14d84fe0e9fadf251dc51ffc181173b662" datatype="html">
         <source>Search Base</source>
+        <target state="translated">Base de pesquisa</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">464</context>
@@ -2969,6 +3065,7 @@
       </trans-unit>
       <trans-unit id="e01d54ecc1a0fcf9525a3c100ed8b83d94e61c23" datatype="html">
         <source>Search Filter</source>
+        <target state="translated">Filtro de pesquisa</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">469</context>
@@ -2977,6 +3074,7 @@
       </trans-unit>
       <trans-unit id="eb3d5aefff38a814b76da74371cbf02c0789a1ef" datatype="html">
         <source>Logs</source>
+        <target state="translated">Registros</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.html</context>
           <context context-type="linenumber">478</context>
@@ -2985,6 +3083,7 @@
       </trans-unit>
       <trans-unit id="7307570005283604795" datatype="html">
         <source>You must enable multi-user mode to access this tab.</source>
+        <target state="translated">Você precisa ativar o modo multiusuário para acessar esta aba.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/settings/settings.component.ts</context>
           <context context-type="linenumber">48</context>
@@ -3000,6 +3099,7 @@
       </trans-unit>
       <trans-unit id="e2319dec5b4ccfb6ed9f55ccabd63650a8fdf547" datatype="html">
         <source>Your subscriptions</source>
+        <target state="translated">Suas inscrições</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/subscriptions/subscriptions.component.html</context>
           <context context-type="linenumber">3</context>
@@ -3008,6 +3108,7 @@
       </trans-unit>
       <trans-unit id="807cf11e6ac1cde912496f764c176bdfdd6b7e19" datatype="html">
         <source>Channels</source>
+        <target state="translated">Canais</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/subscriptions/subscriptions.component.html</context>
           <context context-type="linenumber">8</context>
@@ -3016,6 +3117,7 @@
       </trans-unit>
       <trans-unit id="29b89f751593e1b347eef103891b7a1ff36ec03f" datatype="html">
         <source>Name not available. Channel retrieval in progress.</source>
+        <target state="translated">Nome não disponível. Recuperação do canal em andamento.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/subscriptions/subscriptions.component.html</context>
           <context context-type="linenumber">14</context>
@@ -3024,6 +3126,7 @@
       </trans-unit>
       <trans-unit id="4636cd4a1379c50d471e98786098c4d39e1e82ad" datatype="html">
         <source>You have no channel subscriptions.</source>
+        <target state="translated">Você não está inscrito em um canal.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/subscriptions/subscriptions.component.html</context>
           <context context-type="linenumber">27</context>
@@ -3032,6 +3135,7 @@
       </trans-unit>
       <trans-unit id="47546e45bbb476baaaad38244db444c427ddc502" datatype="html">
         <source>Playlists</source>
+        <target state="translated">Listas de reprodução</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/subscriptions/subscriptions.component.html</context>
           <context context-type="linenumber">30</context>
@@ -3048,6 +3152,7 @@
       </trans-unit>
       <trans-unit id="587b57ced54965d8874c3fd0e9dfedb987e5df04" datatype="html">
         <source>You have no playlist subscriptions.</source>
+        <target state="translated">Você não tem nenhuma lista de reprodução inscrita.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/subscriptions/subscriptions.component.html</context>
           <context context-type="linenumber">49</context>
@@ -3056,6 +3161,7 @@
       </trans-unit>
       <trans-unit id="1372e61c5bd06100844bd43b98b016aabc468f62" datatype="html">
         <source>Select a version:</source>
+        <target state="translated">Selecione uma versão:</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/updater/updater.component.html</context>
           <context context-type="linenumber">3</context>
@@ -3417,7 +3523,7 @@
       </trans-unit>
       <trans-unit id="8425787787095143143" datatype="html" xml:space="preserve">
         <source>Would you like to delete <x id="selected archives amount" equiv-text="this.selection.selected.length"/> archive(s)?</source>
-        <target state="translated">Você gostaria de apagar <x id="selected archives amount" equiv-text="this.selection.selected.length"/>arquivo(s)?</target>
+        <target state="translated">Deseja excluir? <x id="selected archives amount" equiv-text="this.selection.selected.length"/> arquivo(s)?</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/archive-viewer/archive-viewer.component.ts</context>
           <context context-type="linenumber">153</context>
@@ -4194,7 +4300,7 @@
       </trans-unit>
       <trans-unit id="f8c7be184fefd6750e4e5d0c7a90e74721c58f8a" datatype="html" xml:space="preserve">
         <source>Uploader</source>
-        <target state="translated">Uploader</target>
+        <target state="translated">Responsável</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/dialogs/video-info-dialog/video-info-dialog.component.html</context>
           <context context-type="linenumber">22</context>
@@ -4270,6 +4376,434 @@
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/main.component.html</context>
           <context context-type="linenumber">24,25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="e58f5716d6c08b6a841eb003c9f9774b5c5d34a9" datatype="html">
+        <source>Delete and don't download again</source>
+        <target state="translated">Excluir e não baixar novamente</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/unified-file-card/unified-file-card.component.html</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8314249599019746316" datatype="html">
+        <source>Download failed!</source>
+        <target state="translated">Falha ao baixar!</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/main.component.ts</context>
+          <context context-type="linenumber">380</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/main.component.ts</context>
+          <context context-type="linenumber">783</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="af30e51aa8b67e1133a341ec28359be05150e65c" datatype="html">
+        <source>No description available.</source>
+        <target state="translated">Nenhuma descrição disponível.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/player/player.component.html</context>
+          <context context-type="linenumber">25,27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2734512985872312443" datatype="html">
+        <source>Failed to get file information from the server.</source>
+        <target state="translated">Não foi possível obter informações do arquivo do servidor.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/player/player.component.ts</context>
+          <context context-type="linenumber">142</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6789263921624845085" datatype="html">
+        <source>Failed to load playlist!</source>
+        <target state="translated">Falha ao carregar a lista de reprodução!</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/player/player.component.ts</context>
+          <context context-type="linenumber">179</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/player/player.component.ts</context>
+          <context context-type="linenumber">182</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="35cf4cdcedc8ef3f94b6100e0d86836e31dbb908" datatype="html">
+        <source>Force autoplay</source>
+        <target state="translated">Forçar reprodução automática</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.html</context>
+          <context context-type="linenumber">218</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="37469c9f3e31d95087fa22b6c9c3bc64adf1692d" datatype="html">
+        <source>Enable RSS Feed</source>
+        <target state="translated">Ativar feed RSS</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.html</context>
+          <context context-type="linenumber">271</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="61d6b5fa4311b1c617b66dad72496f9dd43b07b4" datatype="html">
+        <source>Be careful enabling this with multi-user mode! User data may be exposed.</source>
+        <target state="translated">Tenha cuidado ao ativar esta função no modo multiusuário! Os dados do usuário podem ser expostos.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.html</context>
+          <context context-type="linenumber">272</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="fd467148a18f0921c10d116d4e0174fe29452be4" datatype="html">
+        <source>See documentation here.</source>
+        <target state="translated">Veja a documentação aqui.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.html</context>
+          <context context-type="linenumber">274</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8bcabdf6b16cad0313a86c7e940c5e3ad7f9f8ab" datatype="html">
+        <source>Notifications</source>
+        <target state="translated">Notificações</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.html</context>
+          <context context-type="linenumber">343</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="c40370dc182b5e4333828b70f7478bde58bb5cfe" datatype="html">
+        <source>Enable notifications</source>
+        <target state="translated">Ativar notificações</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.html</context>
+          <context context-type="linenumber">349</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="33a7c6d5ff3515fa237f1fd4e43df8b65373954d" datatype="html">
+        <source>Enable all notifications</source>
+        <target state="translated">Ativar todas as notificações</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.html</context>
+          <context context-type="linenumber">352</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="9c562d26e041390ecc3f49dabc51cc50ebba7469" datatype="html">
+        <source>Allowed notification types</source>
+        <target state="translated">Tipos de notificação permitidos</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.html</context>
+          <context context-type="linenumber">356</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="c5dc5fbcce45e9b1530e2a5c2baa8ebe722aef4c" datatype="html">
+        <source>Download complete</source>
+        <target state="translated">Baixado com sucesso</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.html</context>
+          <context context-type="linenumber">358</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3ffd9490f3a4c0b24021d25e1dc71fcfe5d39cd6" datatype="html">
+        <source>Download error</source>
+        <target state="translated">Erro ao baixar</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.html</context>
+          <context context-type="linenumber">359</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2361a4f76caaa4574803fbcdca8b0a47c91cc7ed" datatype="html">
+        <source>Task finished</source>
+        <target state="translated">Tarefa terminada</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.html</context>
+          <context context-type="linenumber">360</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="9e766e11a9de375907aaf566897ecc6dac393ebc" datatype="html">
+        <source>Webhook URL</source>
+        <target state="translated">URL do Webhook</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.html</context>
+          <context context-type="linenumber">366</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3264d82792954815be755b3da01e2625458711dc" datatype="html">
+        <source>Discord Webhook URL</source>
+        <target state="translated">URL do webhook do Discord</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.html</context>
+          <context context-type="linenumber">373</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="0cfc9cfe7cd8ea14bc053693b28872da739af02c" datatype="html">
+        <source>See docs here.</source>
+        <target state="translated">Consulte a documentação aqui.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.html</context>
+          <context context-type="linenumber">375</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.html</context>
+          <context context-type="linenumber">382</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.html</context>
+          <context context-type="linenumber">392</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.html</context>
+          <context context-type="linenumber">402</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.html</context>
+          <context context-type="linenumber">409</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7cedb649779673568447b994463b2882c4e0436a" datatype="html">
+        <source>Slack Webhook URL</source>
+        <target state="translated">URL do Webhook do Slack</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.html</context>
+          <context context-type="linenumber">380</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8c1bf02206fbc371ff69ab1b7e35a17ba29d169d" datatype="html">
+        <source>Use ntfy API</source>
+        <target state="translated">Use a API ntfy</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.html</context>
+          <context context-type="linenumber">386</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="06f503e492d6dbcf59e7b9c412ca86913d718689" datatype="html">
+        <source>ntfy topic URL</source>
+        <target state="translated">URL do tópico ntfy</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.html</context>
+          <context context-type="linenumber">390</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5827fde8fcafdd55ae80921ad3ad4aa01012e203" datatype="html">
+        <source>Use gotify API</source>
+        <target state="translated">Use a API gotify</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.html</context>
+          <context context-type="linenumber">396</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="55f559d6f666b945479f534b0c182f70cd0a8a69" datatype="html">
+        <source>Gotify server URL</source>
+        <target state="translated">URL do servidor Gotify</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.html</context>
+          <context context-type="linenumber">400</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="b770c48628d98cb4633d6a17e3f0ba0265376af5" datatype="html">
+        <source>Gotify app token</source>
+        <target state="translated">Token do aplicativo Gotify</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.html</context>
+          <context context-type="linenumber">407</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="38992954440d6afb54aeb58af12ca0123ee5e26e" datatype="html">
+        <source>Use Telegram API</source>
+        <target state="translated">Use a API do Telegram</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.html</context>
+          <context context-type="linenumber">413</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2e076ff9866213d0815961c494aa48b177046b9d" datatype="html">
+        <source>Telegram bot token</source>
+        <target state="translated">Token do bot do Telegram</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.html</context>
+          <context context-type="linenumber">417</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="eeb0ba2e4743901d8f5eebd9a3529aa1f236c608" datatype="html">
+        <source>Create bot here.</source>
+        <target state="translated">Criar bot aqui.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.html</context>
+          <context context-type="linenumber">419</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="144e1a21ebe8fa238f88d2ac27515ed711cfc9a0" datatype="html">
+        <source>Telegram chat ID</source>
+        <target state="translated">ID do chat do Telegram</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.html</context>
+          <context context-type="linenumber">424</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3e420c675b8f3f3702576d52e8bb6e8e1d3feda0" datatype="html">
+        <source>How do I get the chat ID?</source>
+        <target state="translated">Como faço para obter o ID do chat?</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.html</context>
+          <context context-type="linenumber">426</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="a4ed8eba1e057e67d5c2d87b52230f182b3dae4e" datatype="html">
+        <source>Restart required.</source>
+        <target state="translated">É necessário reiniciar.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.html</context>
+          <context context-type="linenumber">446</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="9208873922277364009" datatype="html">
+        <source>Failed to update categories!</source>
+        <target state="translated">Falha ao atualizar as categorias!</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.ts</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6785427850041119037" datatype="html">
+        <source>Delete category</source>
+        <target state="translated">Excluir categoria</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.ts</context>
+          <context context-type="linenumber">158</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2481374649045841364" datatype="html">
+        <source>Would you like to delete <x id="category name" equiv-text="category['name']"/>?</source>
+        <target state="translated">Gostaria de excluir <x id="category name" equiv-text="category['name']"/>?</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.ts</context>
+          <context context-type="linenumber">159</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7332320960988475089" datatype="html">
+        <source>Successfully deleted <x id="category name" equiv-text="category['name']"/>!</source>
+        <target state="translated">Excluído com sucesso <x id="category name" equiv-text="category['name']"/>!</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.ts</context>
+          <context context-type="linenumber">168</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3371159074051387771" datatype="html">
+        <source>Failed to delete <x id="category name" equiv-text="category['name']"/>!</source>
+        <target state="translated">Falha ao excluir <x id="category name" equiv-text="category['name']"/>!</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.ts</context>
+          <context context-type="linenumber">172</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4604336107574138791" datatype="html">
+        <source>Chrome users must drag the 'Alternate URL' link to your bookmarks.</source>
+        <target state="translated">Usuários do Chrome devem arrastar o link "URL alternativa" para seus favoritos.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.ts</context>
+          <context context-type="linenumber">220</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4257962986336738751" datatype="html">
+        <source>Successfully killed all downloads!</source>
+        <target state="translated">Todos os downloads foram cancelados com sucesso!</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.ts</context>
+          <context context-type="linenumber">275</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2600933489084742998" datatype="html">
+        <source>Failed to kill all downloads! Check logs for details.</source>
+        <target state="translated">Falha ao encerrar todos os downloads! Verifique os registros para obter detalhes.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.ts</context>
+          <context context-type="linenumber">278</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.ts</context>
+          <context context-type="linenumber">282</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1942965859829798388" datatype="html">
+        <source>Restarting!</source>
+        <target state="translated">Reiniciando!</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.ts</context>
+          <context context-type="linenumber">290</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6224607866493148072" datatype="html">
+        <source>Failed to restart the server.</source>
+        <target state="translated">Falha ao reiniciar o servidor.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.ts</context>
+          <context context-type="linenumber">292</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6123898845299902958" datatype="html">
+        <source>Successfully transfered DB! Reloading info...</source>
+        <target state="translated">Transferência do banco de dados concluída com sucesso.! Recarregando informações...</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.ts</context>
+          <context context-type="linenumber">323</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5681417617361245213" datatype="html">
+        <source>Failed to transfer DB -- transfer was aborted. Error:</source>
+        <target state="translated">Falha na transferência do banco de dados -- a transferência foi abortada. Erro:</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.ts</context>
+          <context context-type="linenumber">326</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1716030487077666916" datatype="html">
+        <source>Failed to transfer DB -- API call failed. See browser logs for details.</source>
+        <target state="translated">Falha na transferência do banco de dados -- A chamada da API falhou. Consulte os registros do navegador para obter detalhes.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.ts</context>
+          <context context-type="linenumber">330</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6018050954136387828" datatype="html">
+        <source>Connection successful!</source>
+        <target state="translated">Conexão bem sucedida!</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.ts</context>
+          <context context-type="linenumber">340</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4021495815084152271" datatype="html">
+        <source>Connection failed! Error:</source>
+        <target state="translated">Conexão falhou! Erro:</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.ts</context>
+          <context context-type="linenumber">342</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6519219215739537829" datatype="html">
+        <source>Connection failed! Error: Server error. See logs for more info.</source>
+        <target state="translated">Conexão falhou! Erro: Erro no servidor. Consulte os registros para obter mais informações.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/settings/settings.component.ts</context>
+          <context context-type="linenumber">346</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8c6e24eab969d9f63a8a0e9d617aee3b99e28ae6" datatype="html">
+        <source>Play all</source>
+        <target state="translated">Reproduzir tudo</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/subscription/subscription/subscription.component.html</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="674a999dd48d7da565ffdd105602261b8a4761ea" datatype="html">
+        <source>Download zip</source>
+        <target state="translated">Baixar zip</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/subscription/subscription/subscription.component.html</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="0ed98b4c6ec1db6708a963e8a2699478ac97f55c" datatype="html">
+        <source>Add subscription</source>
+        <target state="translated">Adicionar inscrições</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/subscriptions/subscriptions.component.html</context>
+          <context context-type="linenumber">60</context>
         </context-group>
       </trans-unit>
     </body>
