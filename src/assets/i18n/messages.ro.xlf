@@ -500,6 +500,7 @@
       </trans-unit>
       <trans-unit id="8384225360105280028" datatype="html">
         <source>Complete</source>
+        <target state="translated">Completează</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/downloads/downloads.component.ts</context>
           <context context-type="linenumber">38</context>
@@ -507,6 +508,7 @@
       </trans-unit>
       <trans-unit id="3640026747176198246" datatype="html">
         <source>Watch content</source>
+        <target state="translated">Vizionează conținut</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/downloads/downloads.component.ts</context>
           <context context-type="linenumber">50</context>
@@ -514,6 +516,7 @@
       </trans-unit>
       <trans-unit id="8456659390937171831" datatype="html">
         <source>Show error</source>
+        <target state="translated">Arată eroarea</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/downloads/downloads.component.ts</context>
           <context context-type="linenumber">56</context>
@@ -521,6 +524,7 @@
       </trans-unit>
       <trans-unit id="1236604279860679031" datatype="html">
         <source>Restart</source>
+        <target state="translated">Repornește</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/downloads/downloads.component.ts</context>
           <context context-type="linenumber">62</context>
@@ -528,6 +532,7 @@
       </trans-unit>
       <trans-unit id="9042260521669277115" datatype="html">
         <source>Pause</source>
+        <target state="translated">Pauză</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/downloads/downloads.component.ts</context>
           <context context-type="linenumber">68</context>
